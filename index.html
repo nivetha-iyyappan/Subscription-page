@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subscription Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📦 Subscription Page</h1>
+
+  <div class="features">
+    <button onclick="login()">🔒 Login/Register</button>
+    <button onclick="viewPlans()">📜 View available plans</button>
+    <button onclick="subscribePlan()">🛒 Subscribe to a plan</button>
+    <button onclick="renew()">🔄 Renew subscription</button>
+    <button onclick="upgrade()">⬆️ Upgrade subscription</button>
+    <button onclick="cancel()">❌ Cancel subscription</button>
+    <button onclick="applyDiscount()">💰 Apply discount codes</button>
+    <button onclick="admin()">🛠️ Admin dashboard</button>
+    <button onclick="viewHistory()">📖 View subscription history</button>
+    <button onclick="filterSort()">🔍 Filter and sort plans</button>
+    <button onclick="toggleDarkMode()">🌙 Dark mode toggle</button>
+  </div>
+
+  <h2>💎 Available Plans</h2>
+  <div id="plans" class="plans"></div>
+
+  <div id="active-subscription" class="active-sub"></div>
+
+  <h2>📊 Output</h2>
+  <div id="output" class="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
